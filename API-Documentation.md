@@ -1,14 +1,14 @@
 SPICi PLUS API provides access to this tool without having to register an account.
 For the time being available feature in the api is limited to only text data. Using this tool, you can upload your input graph either as a file or from web, choose from 7 different algorithms and get output graph in text.
 
-1. [Usage](https://github.com/LiquidO2/SPICiPLUS/wiki/API-Documentation#usage)
-   - [API endpoint](https://github.com/LiquidO2/SPICiPLUS/wiki/API-Documentation#api-endpoint)
-   - [Parameters](https://github.com/LiquidO2/SPICiPLUS/wiki/API-Documentation#parmeters)
-   - [Clustering algorithms](https://github.com/LiquidO2/SPICiPLUS/wiki/API-Documentation#clustering-algorithms)
-2. [Example requests](https://github.com/LiquidO2/SPICiPLUS/wiki/API-Documentation#example-requests)
-   - [cURL](https://github.com/LiquidO2/SPICiPLUS/wiki/API-Documentation#curl)
-   - [Python](https://github.com/LiquidO2/SPICiPLUS/wiki/API-Documentation#python)
-3. [Limitations](https://github.com/LiquidO2/SPICiPLUS/wiki/API-Documentation#limitations)
+1. [Usage](https://github.com/rasaleh19/SPICiPLUS/wiki/API-Documentation#usage)
+   - [API endpoint](https://github.com/rasaleh19/SPICiPLUS/wiki/API-Documentation#api-endpoint)
+   - [Parameters](https://github.com/rasaleh19/SPICiPLUS/wiki/API-Documentation#parmeters)
+   - [Clustering algorithms](https://github.com/rasaleh19/SPICiPLUS/wiki/API-Documentation#clustering-algorithms)
+2. [Example requests](https://github.com/rasaleh19/SPICiPLUS/wiki/API-Documentation#example-requests)
+   - [cURL](https://github.com/rasaleh19/SPICiPLUS/wiki/API-Documentation#curl)
+   - [Python](https://github.com/rasaleh19/SPICiPLUS/wiki/API-Documentation#python)
+3. [Limitations](https://github.com/rasaleh19/SPICiPLUS/wiki/API-Documentation#limitations)
  
 
 
