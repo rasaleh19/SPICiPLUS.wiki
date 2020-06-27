@@ -41,7 +41,7 @@ There are 7 clustering algorithms to choose from.
 
 # Example requests
 ## cURL
-`$ curl -F 'data=@/C:/Users/abc/Desktop/input.txt' -F input_method=file -F cprogram=2 http://77.68.43.135/spiciplus/afteruploadapi.php`
+`$ curl -F 'data=@/C:/Users/abc/Desktop/input.txt' -F input_method=file -F cprogram=2 http://77.68.43.135/spiciplus/api.php`
 
 **Explanation:** Here a post request is made where **input.txt** is input graph which resides in "C:/Users/abc/Desktop/input.txt", input method is selected as local file upload and clustering method is spici 2.
 
