@@ -16,7 +16,7 @@ For the time being available feature in the api is limited to only text data. Us
 To use this, you need to make a http post request with multipart/form-data. 
 
 ## API endpoint
-`http://77.68.43.135/spiciplus/api.php`
+`http://103.94.135.175/spiciplus/api.php`
 
 ## Parmeters
 Following parameters are available and must be used to make a request. If a parameter is used with wrong value or a parameter is missing, you may get http 500 error. 
@@ -41,7 +41,7 @@ There are 7 clustering algorithms to choose from.
 
 # Example requests
 ## cURL
-`$ curl -F 'data=@/C:/Users/abc/Desktop/input.txt' -F input_method=file -F cprogram=2 http://77.68.43.135/spiciplus/api.php`
+`$ curl -F 'data=@/C:/Users/abc/Desktop/input.txt' -F input_method=file -F cprogram=2 http://103.94.135.175/spiciplus/api.php`
 
 **Explanation:** Here a post request is made where **input.txt** is input graph which resides in "C:/Users/abc/Desktop/input.txt", input method is selected as local file upload and clustering method is spici 2.
 
@@ -50,7 +50,7 @@ There are 7 clustering algorithms to choose from.
 ````import requests 
   
 # api-endpoint 
-URL = "http://77.68.43.135/spiciplus/afteruploadapi.php"
+URL = "http://103.94.135.175/spiciplus/api.php"
   
 files = {'data': open('input.txt', 'rb')}
 values = {'input_method': 'file', 'cprogram': '5'}
